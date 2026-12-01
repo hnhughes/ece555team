@@ -3,3 +3,17 @@
 CDS.log*
 libManager.log*
 **/maestro/
+.cadence/
+.cdsinit
+.remove_locks.sh
+*.cdslck
+*.log
+*.pdf
+LICENSE
+Calibre_Usage_Instructions.txt
+cds.lib.mine
+display.drf
+drc/
+lvs/
+rve_vis_asap7.cto
+set_pdk_path.csh
