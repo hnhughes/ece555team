@@ -15,7 +15,7 @@
 *   valid vector applied 10 times, every single-operand change (0<->+1, 0<->-1,
 *   +1<->-1 on each operand; a 0<->-1 change switches both bits together) exactly once.
 *   Inputs: ideal PWL, 0.025n rise/fall.  VDD = 0.9 V.
-*   Load: FO4 on z0 and z1 = four inverters each (NMOS 2 fins, PMOS 3 fins), powered
+*   Load: FO4 on z0 and z1 = four copies of our INV schematic (NMOS 3 fins, PMOS 3 fins), powered
 *   from their own supply VDDL so that PWR_AVG is the DUT's power only.
 *
 * What is checked (all results in the .lis and the .mt0.csv; 0 = PASS):
@@ -57,20 +57,22 @@ VDD vdd 0 supply
 VSS vss 0 0
 VDDL vddl 0 supply
 
-* FO4 load inverter (testbench only, not part of the design)
-.subckt FO4INV in vddl vss
-mn0 out in vss vss nmos_rvt w='2*27e-9' l=20e-9 nfin=2
-mp0 out in vddl vddl pmos_rvt w='3*27e-9' l=20e-9 nfin=3
-.ends FO4INV
+* FO4 load: four copies of OUR INV cell, netlist exported from the INV schematic
+* (Cadence hspiceD export of ECE555/INV/schematic, transistor prefix changed to m).
+* Named INV_LOAD so it does not clash with the INV subckt inside the DUT netlist.
+.subckt INV_LOAD in out vdd vss
+mxm0 out in vss vss nmos_rvt w=81e-9 l=20e-9 nfin=3
+mxm1 out in vdd vdd pmos_rvt w=81e-9 l=20e-9 nfin=3
+.ends INV_LOAD
 
-xld_z0_1 z0 vddl vss FO4INV
-xld_z0_2 z0 vddl vss FO4INV
-xld_z0_3 z0 vddl vss FO4INV
-xld_z0_4 z0 vddl vss FO4INV
-xld_z1_1 z1 vddl vss FO4INV
-xld_z1_2 z1 vddl vss FO4INV
-xld_z1_3 z1 vddl vss FO4INV
-xld_z1_4 z1 vddl vss FO4INV
+xld_z0_1 z0 nld_z0_1 vddl vss INV_LOAD
+xld_z0_2 z0 nld_z0_2 vddl vss INV_LOAD
+xld_z0_3 z0 nld_z0_3 vddl vss INV_LOAD
+xld_z0_4 z0 nld_z0_4 vddl vss INV_LOAD
+xld_z1_1 z1 nld_z1_1 vddl vss INV_LOAD
+xld_z1_2 z1 nld_z1_2 vddl vss INV_LOAD
+xld_z1_3 z1 nld_z1_3 vddl vss INV_LOAD
+xld_z1_4 z1 nld_z1_4 vddl vss INV_LOAD
 
 *======================================================================
 * Stimulus: one PWL per input pin
