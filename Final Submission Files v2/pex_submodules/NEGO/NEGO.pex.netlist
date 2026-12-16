@@ -1,0 +1,489 @@
+* Design:	NEGO
+* Created:	"Tue Dec 15 2026"
+* Vendor:	"Mentor Graphics Corporation"
+* Program:	"Calibre xACT 3D"
+* Version:	"v2017.4_19.14"
+* Corner Name: typical_27
+* Nominal Temperature: 25C
+* Circuit Temperature: 27C
+* 
+* Integrated TICER reduction is not enabled.
+* SHORT DELAY THRESHOLD: 2e-15
+* Fill Mode: NG
+* PEX REDUCE CC ABSOLUTE : 1
+* PEX REDUCE CC RELATIVE : 0.01
+* Delta transform mode : 344834
+
+* .include "NEGO.pex.netlist.pex"
+
+* Start of included file NEGO.pex.netlist.pex
+
+.subckt PM_NEGO%NET3 VSS 2 3 1
+c1 1 VSS 0.00104205f $X=0.27 $Y=0.0675
+r1 2 1 0.209877 $w=8.1e-08 $l=1.7e-08 $layer=<ENCRYPTED_LAYER_48>
++ $thickness=1e-09 $X=0.2526 $Y=0.0675 $X2=0.27 $Y2=0.0675
+r2 3 1 0.209877 $w=8.1e-08 $l=1.7e-08 $layer=<ENCRYPTED_LAYER_48>
++ $thickness=1e-09 $X=0.2873 $Y=0.0675 $X2=0.27 $Y2=0.0675
+.ends
+
+.subckt PM_NEGO%WS VSS 17 5 11 3 4 1
+c1 1 VSS 0.0076227f $X=0.405 $Y=0.135
+c2 3 VSS 0.0486468f $X=0.405 $Y=0.0245
+c3 4 VSS 0.00434329f $X=0.405 $Y=0.12
+r1 17 16 0.757867 $w=1.8e-08 $l=3.3e-09 $layer=M1 $thickness=3.6e-08 $X=0.405
++ $Y=0.149 $X2=0.405 $Y2=0.1457
+r2 15 16 2.50679 $w=1.8e-08 $l=1.07e-08 $layer=M1 $thickness=3.6e-08 $X=0.405
++ $Y=0.135 $X2=0.405 $Y2=0.1457
+r3 4 15 3.49785 $w=1.8e-08 $l=1.5e-08 $layer=M1 $thickness=3.6e-08 $X=0.405
++ $Y=0.12 $X2=0.405 $Y2=0.135
+r4 1 8 7.58422 $w=1.77778e-08 $layer=LIG $thickness=5.15556e-08 $X=0.405
++ $Y=0.135 $X2=0.405 $Y2=0.135
+r5 1 15 28.9687 $w=1.6e-08 $l=1.8e-08 $layer=<ENCRYPTED_LAYER_4> $X=0.405
++ $Y=0.135 $X2=0.405 $Y2=0.135
+r6 11 10 14.6259 $w=2e-08 $l=4.3e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.405 $Y=0.2025 $X2=0.405 $Y2=0.1595
+r7 9 10 3.23131 $w=2e-08 $l=9.5e-09 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.405 $Y=0.15 $X2=0.405 $Y2=0.1595
+r8 8 9 5.23813 $w=2e-08 $l=1.5e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.405 $Y=0.135 $X2=0.405 $Y2=0.15
+r9 7 8 5.23813 $w=2e-08 $l=1.5e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.405 $Y=0.12 $X2=0.405 $Y2=0.135
+r10 6 7 3.23131 $w=2e-08 $l=9.5e-09 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.405 $Y=0.1105 $X2=0.405 $Y2=0.12
+r11 5 6 14.6259 $w=2e-08 $l=4.3e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.405 $Y=0.0675 $X2=0.405 $Y2=0.1105
+r12 5 3 14.6259 $w=2e-08 $l=4.3e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.405 $Y=0.0675 $X2=0.405 $Y2=0.0245
+.ends
+
+.subckt PM_NEGO%SI VSS 17 5 11 3 4
+c1 1 VSS 0.00921288f $X=0.081 $Y=0.135
+c2 3 VSS 0.0881666f $X=0.081 $Y=0.0245
+c3 4 VSS 0.00478261f $X=0.081 $Y=0.12
+r1 17 16 0.757867 $w=1.8e-08 $l=3.3e-09 $layer=M1 $thickness=3.6e-08 $X=0.081
++ $Y=0.149 $X2=0.081 $Y2=0.1457
+r2 15 16 2.50679 $w=1.8e-08 $l=1.07e-08 $layer=M1 $thickness=3.6e-08 $X=0.081
++ $Y=0.135 $X2=0.081 $Y2=0.1457
+r3 4 15 3.49785 $w=1.8e-08 $l=1.5e-08 $layer=M1 $thickness=3.6e-08 $X=0.081
++ $Y=0.12 $X2=0.081 $Y2=0.135
+r4 1 8 7.58422 $w=1.77778e-08 $layer=LIG $thickness=5.15556e-08 $X=0.081
++ $Y=0.135 $X2=0.081 $Y2=0.135
+r5 1 15 28.9687 $w=1.6e-08 $l=1.8e-08 $layer=<ENCRYPTED_LAYER_4> $X=0.081
++ $Y=0.135 $X2=0.081 $Y2=0.135
+r6 11 10 14.6259 $w=2e-08 $l=4.3e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.081 $Y=0.2025 $X2=0.081 $Y2=0.1595
+r7 9 10 3.23131 $w=2e-08 $l=9.5e-09 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.081 $Y=0.15 $X2=0.081 $Y2=0.1595
+r8 8 9 5.23813 $w=2e-08 $l=1.5e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.081 $Y=0.135 $X2=0.081 $Y2=0.15
+r9 7 8 5.23813 $w=2e-08 $l=1.5e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.081 $Y=0.12 $X2=0.081 $Y2=0.135
+r10 6 7 3.23131 $w=2e-08 $l=9.5e-09 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.081 $Y=0.1105 $X2=0.081 $Y2=0.12
+r11 5 6 14.6259 $w=2e-08 $l=4.3e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.081 $Y=0.0675 $X2=0.081 $Y2=0.1105
+r12 5 3 14.6259 $w=2e-08 $l=4.3e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.081 $Y=0.0675 $X2=0.081 $Y2=0.0245
+.ends
+
+.subckt PM_NEGO%NET26 VSS 15 32 33 35 10 11 2 12 3 13 1
+c1 1 VSS 0.00653848f $X=0.216 $Y=0.2025
+c2 2 VSS 0.00693192f $X=0.324 $Y=0.2025
+c3 3 VSS 0.00956362f $X=0.432 $Y=0.2025
+c4 10 VSS 0.0374357f $X=0.218 $Y=0.2025
+c5 11 VSS 0.00329843f $X=0.3095 $Y=0.2025
+c6 12 VSS 0.0386029f $X=0.4175 $Y=0.2025
+c7 13 VSS 0.0205878f $X=0.2045 $Y=0.23
+r1 12 3 0.154321 $w=8.1e-08 $l=1.25e-08 $layer=<ENCRYPTED_LAYER_49>
++ $thickness=1e-09 $X=0.4175 $Y=0.2025 $X2=0.432 $Y2=0.2025
+r2 35 12 0.0308642 $w=8.1e-08 $l=2.5e-09 $layer=<ENCRYPTED_LAYER_49>
++ $thickness=1e-09 $X=0.4146 $Y=0.2025 $X2=0.4175 $Y2=0.2025
+r3 33 31 0.0308642 $w=8.1e-08 $l=2.5e-09 $layer=<ENCRYPTED_LAYER_49>
++ $thickness=1e-09 $X=0.3413 $Y=0.2025 $X2=0.3385 $Y2=0.2025
+r4 2 31 0.179012 $w=8.1e-08 $l=1.45e-08 $layer=<ENCRYPTED_LAYER_49>
++ $thickness=1e-09 $X=0.324 $Y=0.2025 $X2=0.3385 $Y2=0.2025
+r5 11 2 0.179012 $w=8.1e-08 $l=1.45e-08 $layer=<ENCRYPTED_LAYER_49>
++ $thickness=1e-09 $X=0.3095 $Y=0.2025 $X2=0.324 $Y2=0.2025
+r6 32 11 0.0308642 $w=8.1e-08 $l=2.5e-09 $layer=<ENCRYPTED_LAYER_49>
++ $thickness=1e-09 $X=0.3066 $Y=0.2025 $X2=0.3095 $Y2=0.2025
+r7 3 28 19.3796 $w=1.8e-08 $l=1.8e-08 $layer=<ENCRYPTED_LAYER_7> $X=0.432
++ $Y=0.2025 $X2=0.432 $Y2=0.23
+r8 2 21 19.3796 $w=1.8e-08 $l=1.8e-08 $layer=<ENCRYPTED_LAYER_7> $X=0.324
++ $Y=0.2025 $X2=0.324 $Y2=0.23
+r9 27 28 3.14806 $w=1.8e-08 $l=1.35e-08 $layer=M1 $thickness=3.6e-08 $X=0.4185
++ $Y=0.23 $X2=0.432 $Y2=0.23
+r10 26 27 3.14806 $w=1.8e-08 $l=1.35e-08 $layer=M1 $thickness=3.6e-08 $X=0.405
++ $Y=0.23 $X2=0.4185 $Y2=0.23
+r11 25 26 6.29612 $w=1.8e-08 $l=2.7e-08 $layer=M1 $thickness=3.6e-08 $X=0.378
++ $Y=0.23 $X2=0.405 $Y2=0.23
+r12 24 25 6.29612 $w=1.8e-08 $l=2.7e-08 $layer=M1 $thickness=3.6e-08 $X=0.351
++ $Y=0.23 $X2=0.378 $Y2=0.23
+r13 23 24 2.56509 $w=1.8e-08 $l=1.1e-08 $layer=M1 $thickness=3.6e-08 $X=0.34
++ $Y=0.23 $X2=0.351 $Y2=0.23
+r14 22 23 1.04935 $w=1.8e-08 $l=4.5e-09 $layer=M1 $thickness=3.6e-08 $X=0.3355
++ $Y=0.23 $X2=0.34 $Y2=0.23
+r15 21 22 2.68168 $w=1.8e-08 $l=1.15e-08 $layer=M1 $thickness=3.6e-08 $X=0.324
++ $Y=0.23 $X2=0.3355 $Y2=0.23
+r16 20 21 3.14806 $w=1.8e-08 $l=1.35e-08 $layer=M1 $thickness=3.6e-08 $X=0.3105
++ $Y=0.23 $X2=0.324 $Y2=0.23
+r17 19 20 3.14806 $w=1.8e-08 $l=1.35e-08 $layer=M1 $thickness=3.6e-08 $X=0.297
++ $Y=0.23 $X2=0.3105 $Y2=0.23
+r18 18 19 2.56509 $w=1.8e-08 $l=1.1e-08 $layer=M1 $thickness=3.6e-08 $X=0.286
++ $Y=0.23 $X2=0.297 $Y2=0.23
+r19 17 18 7.34548 $w=1.8e-08 $l=3.15e-08 $layer=M1 $thickness=3.6e-08 $X=0.2545
++ $Y=0.23 $X2=0.286 $Y2=0.23
+r20 16 17 8.97781 $w=1.8e-08 $l=3.85e-08 $layer=M1 $thickness=3.6e-08 $X=0.216
++ $Y=0.23 $X2=0.2545 $Y2=0.23
+r21 13 16 2.68168 $w=1.8e-08 $l=1.15e-08 $layer=M1 $thickness=3.6e-08 $X=0.2045
++ $Y=0.23 $X2=0.216 $Y2=0.23
+r22 1 16 19.3796 $w=1.8e-08 $l=1.8e-08 $layer=<ENCRYPTED_LAYER_7> $X=0.216
++ $Y=0.2025 $X2=0.216 $Y2=0.23
+r23 15 14 0.0308642 $w=8.1e-08 $l=2.5e-09 $layer=<ENCRYPTED_LAYER_49>
++ $thickness=1e-09 $X=0.2333 $Y=0.2025 $X2=0.2305 $Y2=0.2025
+r24 10 14 0.154321 $w=8.1e-08 $l=1.25e-08 $layer=<ENCRYPTED_LAYER_49>
++ $thickness=1e-09 $X=0.218 $Y=0.2025 $X2=0.2305 $Y2=0.2025
+r25 1 10 1e-05 $l=2e-09 $X=0.216 $Y=0.2025 $X2=0.218 $Y2=0.2025
+.ends
+
+.subckt PM_NEGO%NET7 VSS 15 29 31 10 11 12 3 13 1 2
+c1 1 VSS 0.00959545f $X=0.108 $Y=0.0675
+c2 2 VSS 0.00688045f $X=0.216 $Y=0.0675
+c3 3 VSS 0.00779331f $X=0.432 $Y=0.0675
+c4 10 VSS 0.0388417f $X=0.0935 $Y=0.0675
+c5 11 VSS 0.0381193f $X=0.218 $Y=0.0675
+c6 12 VSS 0.0388909f $X=0.4175 $Y=0.0675
+c7 13 VSS 0.0295316f $X=0.0965 $Y=0.04
+r1 12 3 0.154321 $w=8.1e-08 $l=1.25e-08 $layer=<ENCRYPTED_LAYER_48>
++ $thickness=1e-09 $X=0.4175 $Y=0.0675 $X2=0.432 $Y2=0.0675
+r2 31 12 0.0308642 $w=8.1e-08 $l=2.5e-09 $layer=<ENCRYPTED_LAYER_48>
++ $thickness=1e-09 $X=0.4146 $Y=0.0675 $X2=0.4175 $Y2=0.0675
+r3 29 28 0.0308642 $w=8.1e-08 $l=2.5e-09 $layer=<ENCRYPTED_LAYER_48>
++ $thickness=1e-09 $X=0.2333 $Y=0.0675 $X2=0.2305 $Y2=0.0675
+r4 11 28 0.154321 $w=8.1e-08 $l=1.25e-08 $layer=<ENCRYPTED_LAYER_48>
++ $thickness=1e-09 $X=0.218 $Y=0.0675 $X2=0.2305 $Y2=0.0675
+r5 3 26 19.3796 $w=1.8e-08 $l=1.8e-08 $layer=<ENCRYPTED_LAYER_7> $X=0.432
++ $Y=0.0675 $X2=0.432 $Y2=0.04
+r6 2 19 19.3796 $w=1.8e-08 $l=1.8e-08 $layer=<ENCRYPTED_LAYER_7> $X=0.216
++ $Y=0.0675 $X2=0.216 $Y2=0.04
+r7 25 26 3.14806 $w=1.8e-08 $l=1.35e-08 $layer=M1 $thickness=3.6e-08 $X=0.4185
++ $Y=0.04 $X2=0.432 $Y2=0.04
+r8 24 25 3.14806 $w=1.8e-08 $l=1.35e-08 $layer=M1 $thickness=3.6e-08 $X=0.405
++ $Y=0.04 $X2=0.4185 $Y2=0.04
+r9 23 24 6.29612 $w=1.8e-08 $l=2.7e-08 $layer=M1 $thickness=3.6e-08 $X=0.378
++ $Y=0.04 $X2=0.405 $Y2=0.04
+r10 22 23 6.29612 $w=1.8e-08 $l=2.7e-08 $layer=M1 $thickness=3.6e-08 $X=0.351
++ $Y=0.04 $X2=0.378 $Y2=0.04
+r11 21 22 2.56509 $w=1.8e-08 $l=1.1e-08 $layer=M1 $thickness=3.6e-08 $X=0.34
++ $Y=0.04 $X2=0.351 $Y2=0.04
+r12 20 21 13.6416 $w=1.8e-08 $l=5.85e-08 $layer=M1 $thickness=3.6e-08 $X=0.2815
++ $Y=0.04 $X2=0.34 $Y2=0.04
+r13 19 20 15.2739 $w=1.8e-08 $l=6.55e-08 $layer=M1 $thickness=3.6e-08 $X=0.216
++ $Y=0.04 $X2=0.2815 $Y2=0.04
+r14 18 19 8.39483 $w=1.8e-08 $l=3.6e-08 $layer=M1 $thickness=3.6e-08 $X=0.18
++ $Y=0.04 $X2=0.216 $Y2=0.04
+r15 17 18 10.4935 $w=1.8e-08 $l=4.5e-08 $layer=M1 $thickness=3.6e-08 $X=0.135
++ $Y=0.04 $X2=0.18 $Y2=0.04
+r16 16 17 6.29612 $w=1.8e-08 $l=2.7e-08 $layer=M1 $thickness=3.6e-08 $X=0.108
++ $Y=0.04 $X2=0.135 $Y2=0.04
+r17 13 16 2.68168 $w=1.8e-08 $l=1.15e-08 $layer=M1 $thickness=3.6e-08 $X=0.0965
++ $Y=0.04 $X2=0.108 $Y2=0.04
+r18 1 16 19.3796 $w=1.8e-08 $l=1.8e-08 $layer=<ENCRYPTED_LAYER_7> $X=0.108
++ $Y=0.0675 $X2=0.108 $Y2=0.04
+r19 10 1 0.154321 $w=8.1e-08 $l=1.25e-08 $layer=<ENCRYPTED_LAYER_48>
++ $thickness=1e-09 $X=0.0935 $Y=0.0675 $X2=0.108 $Y2=0.0675
+r20 15 10 0.0308642 $w=8.1e-08 $l=2.5e-09 $layer=<ENCRYPTED_LAYER_48>
++ $thickness=1e-09 $X=0.0906 $Y=0.0675 $X2=0.0935 $Y2=0.0675
+r21 2 11 1e-05 $l=2e-09 $X=0.216 $Y=0.0675 $X2=0.218 $Y2=0.0675
+.ends
+
+.subckt PM_NEGO%NI_BAR VSS 31 21 22 42 45 46 1 15 11 2 12 18 17 10 3 13 16
+c1 1 VSS 0.00860962f $X=0.108 $Y=0.2025
+c2 2 VSS 0.00284745f $X=0.27 $Y=0.2025
+c3 3 VSS 0.00402568f $X=0.324 $Y=0.0675
+c4 10 VSS 0.00303812f $X=0.3095 $Y=0.0675
+c5 11 VSS 0.0378888f $X=0.0935 $Y=0.2025
+c6 12 VSS 0.00209511f $X=0.2555 $Y=0.2025
+c7 13 VSS 0.000416016f $X=0.162 $Y=0.079
+c8 14 VSS 0.000765555f $X=0.162 $Y=0.189
+c9 15 VSS 0.00276396f $X=0.0965 $Y=0.189
+c10 16 VSS 0.0014106f $X=0.162 $Y=0.1005
+c11 17 VSS 0.00181983f $X=0.3105 $Y=0.079
+c12 18 VSS 0.00154011f $X=0.1865 $Y=0.189
+r1 46 44 0.0308642 $w=8.1e-08 $l=2.5e-09 $layer=<ENCRYPTED_LAYER_49>
++ $thickness=1e-09 $X=0.2873 $Y=0.2025 $X2=0.2845 $Y2=0.2025
+r2 2 44 0.179012 $w=8.1e-08 $l=1.45e-08 $layer=<ENCRYPTED_LAYER_49>
++ $thickness=1e-09 $X=0.27 $Y=0.2025 $X2=0.2845 $Y2=0.2025
+r3 12 2 0.179012 $w=8.1e-08 $l=1.45e-08 $layer=<ENCRYPTED_LAYER_49>
++ $thickness=1e-09 $X=0.2555 $Y=0.2025 $X2=0.27 $Y2=0.2025
+r4 45 12 0.0308642 $w=8.1e-08 $l=2.5e-09 $layer=<ENCRYPTED_LAYER_49>
++ $thickness=1e-09 $X=0.2526 $Y=0.2025 $X2=0.2555 $Y2=0.2025
+r5 11 1 0.154321 $w=8.1e-08 $l=1.25e-08 $layer=<ENCRYPTED_LAYER_49>
++ $thickness=1e-09 $X=0.0935 $Y=0.2025 $X2=0.108 $Y2=0.2025
+r6 42 11 0.0308642 $w=8.1e-08 $l=2.5e-09 $layer=<ENCRYPTED_LAYER_49>
++ $thickness=1e-09 $X=0.0906 $Y=0.2025 $X2=0.0935 $Y2=0.2025
+r7 2 39 19.3796 $w=1.8e-08 $l=1.8e-08 $layer=<ENCRYPTED_LAYER_7> $X=0.27
++ $Y=0.2025 $X2=0.27 $Y2=0.189
+r8 1 34 19.3796 $w=1.8e-08 $l=1.8e-08 $layer=<ENCRYPTED_LAYER_7> $X=0.108
++ $Y=0.2025 $X2=0.108 $Y2=0.189
+r9 38 39 3.14806 $w=1.8e-08 $l=1.35e-08 $layer=M1 $thickness=3.6e-08 $X=0.2565
++ $Y=0.189 $X2=0.27 $Y2=0.189
+r10 37 38 3.14806 $w=1.8e-08 $l=1.35e-08 $layer=M1 $thickness=3.6e-08 $X=0.243
++ $Y=0.189 $X2=0.2565 $Y2=0.189
+r11 36 37 5.82974 $w=1.8e-08 $l=2.5e-08 $layer=M1 $thickness=3.6e-08 $X=0.218
++ $Y=0.189 $X2=0.243 $Y2=0.189
+r12 18 36 7.34548 $w=1.8e-08 $l=3.15e-08 $layer=M1 $thickness=3.6e-08 $X=0.1865
++ $Y=0.189 $X2=0.218 $Y2=0.189
+r13 34 35 6.29612 $w=1.8e-08 $l=2.7e-08 $layer=M1 $thickness=3.6e-08 $X=0.108
++ $Y=0.189 $X2=0.135 $Y2=0.189
+r14 15 34 2.68168 $w=1.8e-08 $l=1.15e-08 $layer=M1 $thickness=3.6e-08 $X=0.0965
++ $Y=0.189 $X2=0.108 $Y2=0.189
+r15 14 33 4.18306 $w=1.8e-08 $l=2.3e-08 $layer=M1 $thickness=3.6e-08 $X=0.162
++ $Y=0.189 $X2=0.162 $Y2=0.166
+r16 14 35 5.11582 $w=1.8e-08 $l=2.7e-08 $layer=M1 $thickness=3.6e-08 $X=0.162
++ $Y=0.189 $X2=0.135 $Y2=0.189
+r17 14 18 4.53284 $w=1.8e-08 $l=2.45e-08 $layer=M1 $thickness=3.6e-08 $X=0.162
++ $Y=0.189 $X2=0.1865 $Y2=0.189
+r18 32 33 3.55614 $w=1.8e-08 $l=1.53e-08 $layer=M1 $thickness=3.6e-08 $X=0.162
++ $Y=0.1507 $X2=0.162 $Y2=0.166
+r19 31 32 0.408082 $w=1.8e-08 $l=1.7e-09 $layer=M1 $thickness=3.6e-08 $X=0.162
++ $Y=0.149 $X2=0.162 $Y2=0.1507
+r20 31 30 4.25571 $w=1.8e-08 $l=1.83e-08 $layer=M1 $thickness=3.6e-08 $X=0.162
++ $Y=0.149 $X2=0.162 $Y2=0.1307
+r21 16 30 7.05399 $w=1.8e-08 $l=3.02e-08 $layer=M1 $thickness=3.6e-08 $X=0.162
++ $Y=0.1005 $X2=0.162 $Y2=0.1307
+r22 13 29 7.79507 $w=1.8e-08 $l=4.05e-08 $layer=M1 $thickness=3.6e-08 $X=0.162
++ $Y=0.079 $X2=0.2025 $Y2=0.079
+r23 13 16 3.36447 $w=1.8e-08 $l=2.15e-08 $layer=M1 $thickness=3.6e-08 $X=0.162
++ $Y=0.079 $X2=0.162 $Y2=0.1005
+r24 28 29 9.44419 $w=1.8e-08 $l=4.05e-08 $layer=M1 $thickness=3.6e-08 $X=0.243
++ $Y=0.079 $X2=0.2025 $Y2=0.079
+r25 27 28 5.82974 $w=1.8e-08 $l=2.5e-08 $layer=M1 $thickness=3.6e-08 $X=0.268
++ $Y=0.079 $X2=0.243 $Y2=0.079
+r26 26 27 4.19742 $w=1.8e-08 $l=1.8e-08 $layer=M1 $thickness=3.6e-08 $X=0.286
++ $Y=0.079 $X2=0.268 $Y2=0.079
+r27 25 26 2.56509 $w=1.8e-08 $l=1.1e-08 $layer=M1 $thickness=3.6e-08 $X=0.297
++ $Y=0.079 $X2=0.286 $Y2=0.079
+r28 17 23 3.14806 $w=1.8e-08 $l=1.35e-08 $layer=M1 $thickness=3.6e-08 $X=0.3105
++ $Y=0.079 $X2=0.324 $Y2=0.079
+r29 17 25 3.14806 $w=1.8e-08 $l=1.35e-08 $layer=M1 $thickness=3.6e-08 $X=0.3105
++ $Y=0.079 $X2=0.297 $Y2=0.079
+r30 3 23 19.3796 $w=1.8e-08 $l=1.8e-08 $layer=<ENCRYPTED_LAYER_7> $X=0.324
++ $Y=0.0675 $X2=0.324 $Y2=0.079
+r31 22 20 0.0308642 $w=8.1e-08 $l=2.5e-09 $layer=<ENCRYPTED_LAYER_48>
++ $thickness=1e-09 $X=0.3413 $Y=0.0675 $X2=0.3385 $Y2=0.0675
+r32 3 20 0.179012 $w=8.1e-08 $l=1.45e-08 $layer=<ENCRYPTED_LAYER_48>
++ $thickness=1e-09 $X=0.324 $Y=0.0675 $X2=0.3385 $Y2=0.0675
+r33 10 3 0.179012 $w=8.1e-08 $l=1.45e-08 $layer=<ENCRYPTED_LAYER_48>
++ $thickness=1e-09 $X=0.3095 $Y=0.0675 $X2=0.324 $Y2=0.0675
+r34 21 10 0.0308642 $w=8.1e-08 $l=2.5e-09 $layer=<ENCRYPTED_LAYER_48>
++ $thickness=1e-09 $X=0.3066 $Y=0.0675 $X2=0.3095 $Y2=0.0675
+.ends
+
+.subckt PM_NEGO%NET11 VSS 2 3 1
+c1 1 VSS 0.0010272f $X=0.378 $Y=0.0675
+r1 2 1 0.209877 $w=8.1e-08 $l=1.7e-08 $layer=<ENCRYPTED_LAYER_48>
++ $thickness=1e-09 $X=0.3606 $Y=0.0675 $X2=0.378 $Y2=0.0675
+r2 3 1 0.209877 $w=8.1e-08 $l=1.7e-08 $layer=<ENCRYPTED_LAYER_48>
++ $thickness=1e-09 $X=0.3953 $Y=0.0675 $X2=0.378 $Y2=0.0675
+.ends
+
+.subckt PM_NEGO%WL VSS 15 5 9 1 4 3
+c1 1 VSS 0.00762661f $X=0.297 $Y=0.135
+c2 3 VSS 0.00934632f $X=0.297 $Y=0.0245
+c3 4 VSS 0.00439395f $X=0.297 $Y=0.12
+r1 15 14 0.757867 $w=1.8e-08 $l=3.3e-09 $layer=M1 $thickness=3.6e-08 $X=0.297
++ $Y=0.149 $X2=0.297 $Y2=0.1457
+r2 13 14 2.50679 $w=1.8e-08 $l=1.07e-08 $layer=M1 $thickness=3.6e-08 $X=0.297
++ $Y=0.135 $X2=0.297 $Y2=0.1457
+r3 4 13 3.49785 $w=1.8e-08 $l=1.5e-08 $layer=M1 $thickness=3.6e-08 $X=0.297
++ $Y=0.12 $X2=0.297 $Y2=0.135
+r4 1 7 7.58422 $w=1.77778e-08 $layer=LIG $thickness=5.15556e-08 $X=0.297
++ $Y=0.135 $X2=0.297 $Y2=0.135
+r5 1 13 28.9687 $w=1.6e-08 $l=1.8e-08 $layer=<ENCRYPTED_LAYER_4> $X=0.297
++ $Y=0.135 $X2=0.297 $Y2=0.135
+r6 9 8 17.0069 $w=2e-08 $l=5e-08 $layer=<ENCRYPTED_LAYER_23> $thickness=5.6e-08
++ $X=0.297 $Y=0.2025 $X2=0.297 $Y2=0.1525
+r7 7 8 6.08847 $w=2e-08 $l=1.75e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.297 $Y=0.135 $X2=0.297 $Y2=0.1525
+r8 6 7 6.08847 $w=2e-08 $l=1.75e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.297 $Y=0.1175 $X2=0.297 $Y2=0.135
+r9 5 6 17.0069 $w=2e-08 $l=5e-08 $layer=<ENCRYPTED_LAYER_23> $thickness=5.6e-08
++ $X=0.297 $Y=0.0675 $X2=0.297 $Y2=0.1175
+r10 5 3 14.6259 $w=2e-08 $l=4.3e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.297 $Y=0.0675 $X2=0.297 $Y2=0.0245
+.ends
+
+.subckt PM_NEGO%XS VSS 17 5 11 1 4 3
+c1 1 VSS 0.00736406f $X=0.243 $Y=0.135
+c2 3 VSS 0.0112798f $X=0.243 $Y=0.0245
+c3 4 VSS 0.00401484f $X=0.243 $Y=0.12
+r1 17 16 0.757867 $w=1.8e-08 $l=3.3e-09 $layer=M1 $thickness=3.6e-08 $X=0.243
++ $Y=0.149 $X2=0.243 $Y2=0.1457
+r2 15 16 2.50679 $w=1.8e-08 $l=1.07e-08 $layer=M1 $thickness=3.6e-08 $X=0.243
++ $Y=0.135 $X2=0.243 $Y2=0.1457
+r3 4 15 3.49785 $w=1.8e-08 $l=1.5e-08 $layer=M1 $thickness=3.6e-08 $X=0.243
++ $Y=0.12 $X2=0.243 $Y2=0.135
+r4 1 8 7.58422 $w=1.77778e-08 $layer=LIG $thickness=5.15556e-08 $X=0.243
++ $Y=0.135 $X2=0.243 $Y2=0.135
+r5 1 15 28.9687 $w=1.6e-08 $l=1.8e-08 $layer=<ENCRYPTED_LAYER_4> $X=0.243
++ $Y=0.135 $X2=0.243 $Y2=0.135
+r6 11 10 14.6259 $w=2e-08 $l=4.3e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.243 $Y=0.2025 $X2=0.243 $Y2=0.1595
+r7 9 10 3.23131 $w=2e-08 $l=9.5e-09 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.243 $Y=0.15 $X2=0.243 $Y2=0.1595
+r8 8 9 5.23813 $w=2e-08 $l=1.5e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.243 $Y=0.135 $X2=0.243 $Y2=0.15
+r9 7 8 5.23813 $w=2e-08 $l=1.5e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.243 $Y=0.12 $X2=0.243 $Y2=0.135
+r10 6 7 3.23131 $w=2e-08 $l=9.5e-09 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.243 $Y=0.1105 $X2=0.243 $Y2=0.12
+r11 5 6 14.6259 $w=2e-08 $l=4.3e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.243 $Y=0.0675 $X2=0.243 $Y2=0.1105
+r12 5 3 14.6259 $w=2e-08 $l=4.3e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.243 $Y=0.0675 $X2=0.243 $Y2=0.0245
+.ends
+
+.subckt PM_NEGO%XL VSS 15 5 9 4 3 1
+c1 1 VSS 0.0070697f $X=0.351 $Y=0.135
+c2 3 VSS 0.0462795f $X=0.351 $Y=0.0245
+c3 4 VSS 0.00405675f $X=0.351 $Y=0.12
+r1 15 14 0.757867 $w=1.8e-08 $l=3.3e-09 $layer=M1 $thickness=3.6e-08 $X=0.351
++ $Y=0.149 $X2=0.351 $Y2=0.1457
+r2 13 14 2.50679 $w=1.8e-08 $l=1.07e-08 $layer=M1 $thickness=3.6e-08 $X=0.351
++ $Y=0.135 $X2=0.351 $Y2=0.1457
+r3 4 13 3.49785 $w=1.8e-08 $l=1.5e-08 $layer=M1 $thickness=3.6e-08 $X=0.351
++ $Y=0.12 $X2=0.351 $Y2=0.135
+r4 1 7 7.58422 $w=1.77778e-08 $layer=LIG $thickness=5.15556e-08 $X=0.351
++ $Y=0.135 $X2=0.351 $Y2=0.135
+r5 1 13 28.9687 $w=1.6e-08 $l=1.8e-08 $layer=<ENCRYPTED_LAYER_4> $X=0.351
++ $Y=0.135 $X2=0.351 $Y2=0.135
+r6 9 8 17.0069 $w=2e-08 $l=5e-08 $layer=<ENCRYPTED_LAYER_23> $thickness=5.6e-08
++ $X=0.351 $Y=0.2025 $X2=0.351 $Y2=0.1525
+r7 7 8 6.08847 $w=2e-08 $l=1.75e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.351 $Y=0.135 $X2=0.351 $Y2=0.1525
+r8 6 7 6.08847 $w=2e-08 $l=1.75e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.351 $Y=0.1175 $X2=0.351 $Y2=0.135
+r9 5 6 17.0069 $w=2e-08 $l=5e-08 $layer=<ENCRYPTED_LAYER_23> $thickness=5.6e-08
++ $X=0.351 $Y=0.0675 $X2=0.351 $Y2=0.1175
+r10 5 3 14.6259 $w=2e-08 $l=4.3e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.351 $Y=0.0675 $X2=0.351 $Y2=0.0245
+.ends
+
+
+* End of included file NEGO.pex.netlist.pex
+
+
+
+*
+.SUBCKT NEGO VSS VDD SI XS WL XL WS NI_BAR
+*
+* VSS VSS
+* VDD VDD
+* SI SI
+* XS XS
+* WL WL
+* XL XL
+* WS WS
+* NI_BAR NI_BAR
+*
+*
+
+MM5 N_MM5_d N_MM5_g VDD VDD pmos_rvt L=2e-08 W=8.1e-08 nfin=3
+MM6 N_MM6_d N_MM6_g N_MM6_s VDD pmos_rvt L=2e-08 W=8.1e-08 nfin=3
+MM8 N_MM8_d N_MM8_g N_MM8_s VDD pmos_rvt L=2e-08 W=8.1e-08 nfin=3
+MM9 N_MM9_d N_MM9_g VDD VDD pmos_rvt L=2e-08 W=8.1e-08 nfin=3
+MM7 N_MM7_d N_MM7_g VDD VDD pmos_rvt L=2e-08 W=8.1e-08 nfin=3
+MM4 N_MM4_d N_MM4_g VSS VSS nmos_rvt L=2e-08 W=8.1e-08 nfin=3
+MM1 N_MM1_d N_MM1_g N_MM1_s VSS nmos_rvt L=2e-08 W=8.1e-08 nfin=3
+MM0 N_MM0_d N_MM0_g N_MM0_s VSS nmos_rvt L=2e-08 W=8.1e-08 nfin=3
+MM2 N_MM2_d N_MM2_g N_MM2_s VSS nmos_rvt L=2e-08 W=8.1e-08 nfin=3
+MM3 N_MM3_d N_MM3_g N_MM3_s VSS nmos_rvt L=2e-08 W=8.1e-08 nfin=3
+
+
+* .include "NEGO.pex.netlist.pxi"
+
+* Start of included file NEGO.pex.netlist.pxi
+x_PM_NEGO%NET3 VSS N_MM1_d N_MM0_s N_NET3_1 PM_NEGO%NET3
+cc_1 N_NET3_1 N_XS_3 0.0174879f $X=0.27 $Y=0.0675
+cc_2 N_NET3_1 N_WL_3 0.0173299f $X=0.27 $Y=0.0675
+x_PM_NEGO%WS VSS WS N_MM3_g N_MM7_g N_WS_3 N_WS_4 N_WS_1 PM_NEGO%WS
+cc_3 N_WS_3 N_XL_1 0.0010512f $X=0.405 $Y=0.0245
+cc_4 N_WS_4 N_XL_4 0.00175164f $X=0.405 $Y=0.12
+cc_5 N_WS_3 N_XL_3 0.00590689f $X=0.405 $Y=0.0245
+x_PM_NEGO%SI VSS SI N_MM4_g N_MM5_g N_SI_3 N_SI_4 PM_NEGO%SI
+x_PM_NEGO%NET26 VSS N_MM6_s N_MM8_s N_MM9_d N_MM7_d N_NET26_10 N_NET26_11
++ N_NET26_2 N_NET26_12 N_NET26_3 N_NET26_13 N_NET26_1 PM_NEGO%NET26
+cc_6 N_NET26_10 N_XS_1 0.000636833f $X=0.218 $Y=0.2025
+cc_7 N_NET26_10 N_XS_3 0.0356184f $X=0.218 $Y=0.2025
+cc_8 N_NET26_11 N_WL_1 0.000585618f $X=0.3095 $Y=0.2025
+cc_9 N_NET26_11 N_WL_3 0.035734f $X=0.3095 $Y=0.2025
+cc_10 N_NET26_11 N_XL_4 0.000523226f $X=0.3095 $Y=0.2025
+cc_11 N_NET26_11 N_XL_1 0.000587445f $X=0.3095 $Y=0.2025
+cc_12 N_NET26_2 N_XL_3 0.000890074f $X=0.324 $Y=0.2025
+cc_13 N_NET26_11 N_XL_3 0.0347722f $X=0.3095 $Y=0.2025
+cc_14 N_NET26_12 N_WS_4 0.000664144f $X=0.4175 $Y=0.2025
+cc_15 N_NET26_12 N_WS_1 0.000701472f $X=0.4175 $Y=0.2025
+cc_16 N_NET26_3 N_WS_3 0.00107208f $X=0.432 $Y=0.2025
+cc_17 N_NET26_12 N_WS_3 0.035156f $X=0.4175 $Y=0.2025
+cc_18 N_NET26_13 N_NI_BAR_12 0.000614603f $X=0.2045 $Y=0.23
+cc_19 N_NET26_1 N_NI_BAR_18 0.000663632f $X=0.216 $Y=0.2025
+cc_20 N_NET26_10 N_NI_BAR_12 0.00188674f $X=0.218 $Y=0.2025
+cc_21 N_NET26_13 N_NI_BAR_2 0.000874574f $X=0.2045 $Y=0.23
+cc_22 N_NET26_2 N_NI_BAR_2 0.00144136f $X=0.324 $Y=0.2025
+cc_23 N_NET26_1 N_NI_BAR_2 0.00541535f $X=0.216 $Y=0.2025
+cc_24 N_NET26_13 N_NI_BAR_18 0.00939122f $X=0.2045 $Y=0.23
+x_PM_NEGO%NET7 VSS N_MM4_d N_MM1_s N_MM3_s N_NET7_10 N_NET7_11 N_NET7_12
++ N_NET7_3 N_NET7_13 N_NET7_1 N_NET7_2 PM_NEGO%NET7
+cc_25 N_NET7_10 N_SI_3 0.0375506f $X=0.0935 $Y=0.0675
+cc_26 N_NET7_11 N_XS_1 0.000739436f $X=0.218 $Y=0.0675
+cc_27 N_NET7_11 N_XS_3 0.036909f $X=0.218 $Y=0.0675
+cc_28 N_NET7_12 N_WS_4 0.000747234f $X=0.4175 $Y=0.0675
+cc_29 N_NET7_12 N_WS_1 0.000789913f $X=0.4175 $Y=0.0675
+cc_30 N_NET7_3 N_WS_3 0.00144232f $X=0.432 $Y=0.0675
+cc_31 N_NET7_12 N_WS_3 0.0363729f $X=0.4175 $Y=0.0675
+x_PM_NEGO%NI_BAR VSS NI_BAR N_MM0_d N_MM2_d N_MM5_d N_MM6_d N_MM8_d N_NI_BAR_1
++ N_NI_BAR_15 N_NI_BAR_11 N_NI_BAR_2 N_NI_BAR_12 N_NI_BAR_18 N_NI_BAR_17
++ N_NI_BAR_10 N_NI_BAR_3 N_NI_BAR_13 N_NI_BAR_16 PM_NEGO%NI_BAR
+cc_32 N_NI_BAR_1 N_SI_3 0.00150884f $X=0.108 $Y=0.2025
+cc_33 N_NI_BAR_15 N_SI_4 0.00197811f $X=0.0965 $Y=0.189
+cc_34 N_NI_BAR_11 N_SI_3 0.035626f $X=0.0935 $Y=0.2025
+cc_35 N_NI_BAR_2 N_XS_3 0.000774089f $X=0.27 $Y=0.2025
+cc_36 N_NI_BAR_12 N_XS_1 0.000854575f $X=0.2555 $Y=0.2025
+cc_37 N_NI_BAR_2 N_XS_1 0.000860904f $X=0.27 $Y=0.2025
+cc_38 N_NI_BAR_18 N_XS_4 0.00116166f $X=0.1865 $Y=0.189
+cc_39 N_NI_BAR_17 N_XS_4 0.00402001f $X=0.3105 $Y=0.079
+cc_40 N_NI_BAR_12 N_XS_3 0.0349679f $X=0.2555 $Y=0.2025
+cc_41 N_NI_BAR_10 N_WL_4 0.000540984f $X=0.3095 $Y=0.0675
+cc_42 N_NI_BAR_2 N_WL_3 0.000786613f $X=0.27 $Y=0.2025
+cc_43 N_NI_BAR_2 N_WL_1 0.000824141f $X=0.27 $Y=0.2025
+cc_44 N_NI_BAR_3 N_WL_3 0.00104814f $X=0.324 $Y=0.0675
+cc_45 N_NI_BAR_12 N_WL_1 0.0013236f $X=0.2555 $Y=0.2025
+cc_46 N_NI_BAR_17 N_WL_4 0.00312937f $X=0.3105 $Y=0.079
+cc_47 N_NI_BAR_12 N_WL_3 0.0148211f $X=0.2555 $Y=0.2025
+cc_48 N_NI_BAR_10 N_WL_3 0.053712f $X=0.3095 $Y=0.0675
+cc_49 N_NI_BAR_10 N_XL_1 0.00069099f $X=0.3095 $Y=0.0675
+cc_50 N_NI_BAR_3 N_XL_3 0.00107949f $X=0.324 $Y=0.0675
+cc_51 N_NI_BAR_17 N_XL_4 0.0014875f $X=0.3105 $Y=0.079
+cc_52 N_NI_BAR_10 N_XL_3 0.0351505f $X=0.3095 $Y=0.0675
+cc_53 N_NI_BAR_3 N_NET7_13 0.00161293f $X=0.324 $Y=0.0675
+cc_54 N_NI_BAR_13 N_NET7_13 0.00206541f $X=0.162 $Y=0.079
+cc_55 N_NI_BAR_16 N_NET7_1 0.000949695f $X=0.162 $Y=0.1005
+cc_56 N_NI_BAR_17 N_NET7_2 0.00130901f $X=0.3105 $Y=0.079
+cc_57 N_NI_BAR_17 N_NET7_13 0.0163251f $X=0.3105 $Y=0.079
+x_PM_NEGO%NET11 VSS N_MM2_s N_MM3_d N_NET11_1 PM_NEGO%NET11
+cc_58 N_NET11_1 N_XL_3 0.0174463f $X=0.378 $Y=0.0675
+cc_59 N_NET11_1 N_WS_3 0.0173629f $X=0.378 $Y=0.0675
+x_PM_NEGO%WL VSS WL N_MM0_g N_MM8_g N_WL_1 N_WL_4 N_WL_3 PM_NEGO%WL
+cc_60 N_WL_1 N_XS_1 0.00100745f $X=0.297 $Y=0.135
+cc_61 N_WL_4 N_XS_4 0.00138768f $X=0.297 $Y=0.12
+cc_62 N_WL_3 N_XS_3 0.00584024f $X=0.297 $Y=0.0245
+x_PM_NEGO%XS VSS XS N_MM1_g N_MM6_g N_XS_1 N_XS_4 N_XS_3 PM_NEGO%XS
+x_PM_NEGO%XL VSS XL N_MM2_g N_MM9_g N_XL_4 N_XL_3 N_XL_1 PM_NEGO%XL
+cc_63 N_XL_4 N_WL_4 0.00147816f $X=0.351 $Y=0.12
+cc_64 N_XL_3 N_WL_3 0.00481463f $X=0.351 $Y=0.0245
+
+
+* End of included file NEGO.pex.netlist.pxi
+.ENDS
+*
+

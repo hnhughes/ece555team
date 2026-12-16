@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      hnhughes
+HostName                       linux-2622.lab.cae.wisc.edu
+ProcessIdentifier              857850
+ProcessCreationTime_UTC        1797360232
+ProcessCreationTime_Readable   Tue Dec 15 12:43:52 2026 CST
+AppIdentifier                  OA File System Design Manager
+OSType                         unix
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         /userspace/hnhughes/ece555team/ece555_team_lib/NAND/layout/layout.oa.cdslck
+TimeEditLocked                 Tue Dec 15 15:22:14 2026 CST

@@ -1,0 +1,197 @@
+* Design:	NAND
+* Created:	"Tue Dec 15 2026"
+* Vendor:	"Mentor Graphics Corporation"
+* Program:	"Calibre xACT 3D"
+* Version:	"v2017.4_19.14"
+* Corner Name: typical_27
+* Nominal Temperature: 25C
+* Circuit Temperature: 27C
+* 
+* Integrated TICER reduction is not enabled.
+* SHORT DELAY THRESHOLD: 2e-15
+* Fill Mode: NG
+* PEX REDUCE CC ABSOLUTE : 1
+* PEX REDUCE CC RELATIVE : 0.01
+* Delta transform mode : 344834
+
+* .include "NAND.pex.netlist.pex"
+
+* Start of included file NAND.pex.netlist.pex
+
+.subckt PM_NAND%A VSS 19 5 11 3 1 4
+c1 1 VSS 0.0112074f $X=0.076 $Y=0.135
+c2 3 VSS 0.0488225f $X=0.081 $Y=0.0245
+c3 4 VSS 0.00660871f $X=0.072 $Y=0.1175
+r1 19 18 3.78933 $w=1.8e-08 $l=1.63e-08 $layer=M1 $thickness=3.6e-08 $X=0.072
++ $Y=0.176 $X2=0.072 $Y2=0.1597
+r2 17 18 5.77145 $w=1.8e-08 $l=2.47e-08 $layer=M1 $thickness=3.6e-08 $X=0.072
++ $Y=0.135 $X2=0.072 $Y2=0.1597
+r3 4 17 4.08082 $w=1.8e-08 $l=1.75e-08 $layer=M1 $thickness=3.6e-08 $X=0.072
++ $Y=0.1175 $X2=0.072 $Y2=0.135
+r4 1 13 2.1415 $w=2.4e-08 $l=1e-08 $layer=LIG $thickness=4.8e-08 $X=0.076
++ $Y=0.135 $X2=0.086 $Y2=0.135
+r5 1 17 19.3796 $w=1.8e-08 $l=1.8e-08 $layer=<ENCRYPTED_LAYER_4> $X=0.076
++ $Y=0.135 $X2=0.072 $Y2=0.135
+r6 11 10 14.6259 $w=2e-08 $l=4.3e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.081 $Y=0.2025 $X2=0.081 $Y2=0.1595
+r7 9 10 2.55104 $w=2e-08 $l=7.5e-09 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.081 $Y=0.152 $X2=0.081 $Y2=0.1595
+r8 8 9 5.98643 $w=2e-08 $l=1.7e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.081 $Y=0.135 $X2=0.081 $Y2=0.152
+r9 8 13 5.35649 $w=2.11765e-08 $l=5e-09 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.36471e-08 $X=0.081 $Y=0.135 $X2=0.086 $Y2=0.135
+r10 7 8 5.98643 $w=2e-08 $l=1.7e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.081 $Y=0.118 $X2=0.081 $Y2=0.135
+r11 6 7 2.55104 $w=2e-08 $l=7.5e-09 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.081 $Y=0.1105 $X2=0.081 $Y2=0.118
+r12 5 6 14.6259 $w=2e-08 $l=4.3e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.081 $Y=0.0675 $X2=0.081 $Y2=0.1105
+r13 5 3 14.6259 $w=2e-08 $l=4.3e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.081 $Y=0.0675 $X2=0.081 $Y2=0.0245
+.ends
+
+.subckt PM_NAND%B VSS 19 5 11 3 1 4
+c1 1 VSS 0.0120767f $X=0.13 $Y=0.135
+c2 3 VSS 0.0857592f $X=0.135 $Y=0.0245
+c3 4 VSS 0.00660301f $X=0.144 $Y=0.1175
+r1 19 18 3.78933 $w=1.8e-08 $l=1.63e-08 $layer=M1 $thickness=3.6e-08 $X=0.144
++ $Y=0.176 $X2=0.144 $Y2=0.1597
+r2 17 18 5.77145 $w=1.8e-08 $l=2.47e-08 $layer=M1 $thickness=3.6e-08 $X=0.144
++ $Y=0.135 $X2=0.144 $Y2=0.1597
+r3 4 17 4.08082 $w=1.8e-08 $l=1.75e-08 $layer=M1 $thickness=3.6e-08 $X=0.144
++ $Y=0.1175 $X2=0.144 $Y2=0.135
+r4 13 17 19.3796 $w=1.8e-08 $l=1.8e-08 $layer=<ENCRYPTED_LAYER_4> $X=0.14
++ $Y=0.135 $X2=0.144 $Y2=0.135
+r5 1 13 2.1415 $w=2.4e-08 $l=1e-08 $layer=LIG $thickness=4.8e-08 $X=0.13
++ $Y=0.135 $X2=0.14 $Y2=0.135
+r6 11 10 14.6259 $w=2e-08 $l=4.3e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.135 $Y=0.2025 $X2=0.135 $Y2=0.1595
+r7 9 10 2.55104 $w=2e-08 $l=7.5e-09 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.135 $Y=0.152 $X2=0.135 $Y2=0.1595
+r8 8 9 5.98643 $w=2e-08 $l=1.7e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.135 $Y=0.135 $X2=0.135 $Y2=0.152
+r9 8 13 5.35649 $w=2.11765e-08 $l=5e-09 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.36471e-08 $X=0.135 $Y=0.135 $X2=0.14 $Y2=0.135
+r10 7 8 5.98643 $w=2e-08 $l=1.7e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.135 $Y=0.118 $X2=0.135 $Y2=0.135
+r11 6 7 2.55104 $w=2e-08 $l=7.5e-09 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.135 $Y=0.1105 $X2=0.135 $Y2=0.118
+r12 5 6 14.6259 $w=2e-08 $l=4.3e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.135 $Y=0.0675 $X2=0.135 $Y2=0.1105
+r13 5 3 14.6259 $w=2e-08 $l=4.3e-08 $layer=<ENCRYPTED_LAYER_23>
++ $thickness=5.6e-08 $X=0.135 $Y=0.0675 $X2=0.135 $Y2=0.0245
+.ends
+
+.subckt PM_NAND%Y VSS 19 14 27 28 12 1 7 8
+c1 1 VSS 0.00659632f $X=0.054 $Y=0.0675
+c2 2 VSS 0.00975835f $X=0.108 $Y=0.2025
+c3 7 VSS 0.0373272f $X=0.056 $Y=0.0675
+c4 8 VSS 0.00466289f $X=0.0935 $Y=0.2025
+c5 9 VSS 0.00361647f $X=0.054 $Y=0.0385
+c6 10 VSS 0.00161649f $X=0.108 $Y=0.072
+c7 11 VSS 0.00109368f $X=0.072 $Y=0.072
+c8 12 VSS 0.00368454f $X=0.108 $Y=0.0892
+r1 28 26 0.0308642 $w=8.1e-08 $l=2.5e-09 $layer=<ENCRYPTED_LAYER_49>
++ $thickness=1e-09 $X=0.1253 $Y=0.2025 $X2=0.1225 $Y2=0.2025
+r2 2 26 0.179012 $w=8.1e-08 $l=1.45e-08 $layer=<ENCRYPTED_LAYER_49>
++ $thickness=1e-09 $X=0.108 $Y=0.2025 $X2=0.1225 $Y2=0.2025
+r3 8 2 0.179012 $w=8.1e-08 $l=1.45e-08 $layer=<ENCRYPTED_LAYER_49>
++ $thickness=1e-09 $X=0.0935 $Y=0.2025 $X2=0.108 $Y2=0.2025
+r4 27 8 0.0308642 $w=8.1e-08 $l=2.5e-09 $layer=<ENCRYPTED_LAYER_49>
++ $thickness=1e-09 $X=0.0906 $Y=0.2025 $X2=0.0935 $Y2=0.2025
+r5 2 23 19.3796 $w=1.8e-08 $l=1.8e-08 $layer=<ENCRYPTED_LAYER_7> $X=0.108
++ $Y=0.2025 $X2=0.108 $Y2=0.198
+r6 22 23 2.79828 $w=1.8e-08 $l=1.2e-08 $layer=M1 $thickness=3.6e-08 $X=0.108
++ $Y=0.186 $X2=0.108 $Y2=0.198
+r7 21 22 9.32759 $w=1.8e-08 $l=4e-08 $layer=M1 $thickness=3.6e-08 $X=0.108
++ $Y=0.146 $X2=0.108 $Y2=0.186
+r8 20 21 9.85227 $w=1.8e-08 $l=4.23e-08 $layer=M1 $thickness=3.6e-08 $X=0.108
++ $Y=0.1037 $X2=0.108 $Y2=0.146
+r9 19 20 1.34084 $w=1.8e-08 $l=5.7e-09 $layer=M1 $thickness=3.6e-08 $X=0.107
++ $Y=0.098 $X2=0.108 $Y2=0.1037
+r10 19 12 2.04041 $w=1.8e-08 $l=8.8e-09 $layer=M1 $thickness=3.6e-08 $X=0.107
++ $Y=0.098 $X2=0.108 $Y2=0.0892
+r11 10 18 2.5483 $w=1.8e-08 $l=1.8e-08 $layer=M1 $thickness=3.6e-08 $X=0.108
++ $Y=0.072 $X2=0.09 $Y2=0.072
+r12 10 12 2.37341 $w=1.8e-08 $l=1.72e-08 $layer=M1 $thickness=3.6e-08 $X=0.108
++ $Y=0.072 $X2=0.108 $Y2=0.0892
+r13 11 17 3.01711 $w=1.8e-08 $l=1.8e-08 $layer=M1 $thickness=3.6e-08 $X=0.072
++ $Y=0.072 $X2=0.054 $Y2=0.072
+r14 11 18 4.19742 $w=1.8e-08 $l=1.8e-08 $layer=M1 $thickness=3.6e-08 $X=0.072
++ $Y=0.072 $X2=0.09 $Y2=0.072
+r15 16 17 1.38478 $w=1.8e-08 $l=1.1e-08 $layer=M1 $thickness=3.6e-08 $X=0.054
++ $Y=0.061 $X2=0.054 $Y2=0.072
+r16 15 16 2.56509 $w=1.8e-08 $l=1.1e-08 $layer=M1 $thickness=3.6e-08 $X=0.054
++ $Y=0.05 $X2=0.054 $Y2=0.061
+r17 9 15 2.68168 $w=1.8e-08 $l=1.15e-08 $layer=M1 $thickness=3.6e-08 $X=0.054
++ $Y=0.0385 $X2=0.054 $Y2=0.05
+r18 1 15 19.3796 $w=1.8e-08 $l=1.8e-08 $layer=<ENCRYPTED_LAYER_7> $X=0.054
++ $Y=0.0675 $X2=0.054 $Y2=0.05
+r19 14 13 0.0308642 $w=8.1e-08 $l=2.5e-09 $layer=<ENCRYPTED_LAYER_48>
++ $thickness=1e-09 $X=0.0713 $Y=0.0675 $X2=0.0685 $Y2=0.0675
+r20 7 13 0.154321 $w=8.1e-08 $l=1.25e-08 $layer=<ENCRYPTED_LAYER_48>
++ $thickness=1e-09 $X=0.056 $Y=0.0675 $X2=0.0685 $Y2=0.0675
+r21 1 7 1e-05 $l=2e-09 $X=0.054 $Y=0.0675 $X2=0.056 $Y2=0.0675
+.ends
+
+.subckt PM_NAND%NET1 VSS 6 7 3 1
+c1 1 VSS 0.00553004f $X=0.108 $Y=0.0675
+c2 3 VSS 0.00322029f $X=0.0935 $Y=0.0675
+r1 7 5 0.0308642 $w=8.1e-08 $l=2.5e-09 $layer=<ENCRYPTED_LAYER_48>
++ $thickness=1e-09 $X=0.1253 $Y=0.0675 $X2=0.1225 $Y2=0.0675
+r2 1 5 0.179012 $w=8.1e-08 $l=1.45e-08 $layer=<ENCRYPTED_LAYER_48>
++ $thickness=1e-09 $X=0.108 $Y=0.0675 $X2=0.1225 $Y2=0.0675
+r3 3 1 0.179012 $w=8.1e-08 $l=1.45e-08 $layer=<ENCRYPTED_LAYER_48>
++ $thickness=1e-09 $X=0.0935 $Y=0.0675 $X2=0.108 $Y2=0.0675
+r4 6 3 0.0308642 $w=8.1e-08 $l=2.5e-09 $layer=<ENCRYPTED_LAYER_48>
++ $thickness=1e-09 $X=0.0906 $Y=0.0675 $X2=0.0935 $Y2=0.0675
+.ends
+
+
+* End of included file NAND.pex.netlist.pex
+
+
+
+*
+.SUBCKT NAND VSS VDD A B Y
+*
+* VSS VSS
+* VDD VDD
+* A A
+* B B
+* Y Y
+*
+*
+
+MM2 N_MM2_d N_MM2_g VDD VDD pmos_rvt L=2e-08 W=8.1e-08 nfin=3
+MM3 N_MM3_d N_MM3_g VDD VDD pmos_rvt L=2e-08 W=8.1e-08 nfin=3
+MM0 N_MM0_d N_MM0_g N_MM0_s VSS nmos_rvt L=2e-08 W=8.1e-08 nfin=3
+MM1 N_MM1_d N_MM1_g VSS VSS nmos_rvt L=2e-08 W=8.1e-08 nfin=3
+
+
+* .include "NAND.pex.netlist.pxi"
+
+* Start of included file NAND.pex.netlist.pxi
+x_PM_NAND%A VSS A N_MM0_g N_MM2_g N_A_3 N_A_1 N_A_4 PM_NAND%A
+x_PM_NAND%B VSS B N_MM1_g N_MM3_g N_B_3 N_B_1 N_B_4 PM_NAND%B
+cc_1 N_B_3 N_A_3 0.00476092f $X=0.135 $Y=0.0245
+x_PM_NAND%Y VSS Y N_MM0_d N_MM2_d N_MM3_d N_Y_12 N_Y_1 N_Y_7 N_Y_8 PM_NAND%Y
+cc_2 N_Y_12 N_A_1 0.00102022f $X=0.108 $Y=0.0892
+cc_3 N_Y_1 N_A_3 0.00136412f $X=0.054 $Y=0.0675
+cc_4 N_Y_7 N_A_1 0.00213437f $X=0.056 $Y=0.0675
+cc_5 N_Y_8 N_A_3 0.0148932f $X=0.0935 $Y=0.2025
+cc_6 N_Y_12 N_A_4 0.00806702f $X=0.108 $Y=0.0892
+cc_7 N_Y_7 N_A_3 0.0558299f $X=0.056 $Y=0.0675
+cc_8 N_Y_8 N_B_1 0.00100418f $X=0.0935 $Y=0.2025
+cc_9 N_Y_12 N_B_4 0.00734847f $X=0.108 $Y=0.0892
+cc_10 N_Y_8 N_B_3 0.0364607f $X=0.0935 $Y=0.2025
+x_PM_NAND%NET1 VSS N_MM0_s N_MM1_d N_NET1_3 N_NET1_1 PM_NAND%NET1
+cc_11 N_NET1_3 N_A_3 0.0342183f $X=0.0935 $Y=0.0675
+cc_12 N_NET1_3 N_B_3 0.0343833f $X=0.0935 $Y=0.0675
+cc_13 N_NET1_1 N_Y_1 0.00583881f $X=0.108 $Y=0.0675
+
+
+* End of included file NAND.pex.netlist.pxi
+.ENDS
+*
+

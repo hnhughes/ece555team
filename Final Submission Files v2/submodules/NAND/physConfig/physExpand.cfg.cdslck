@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      hnhughes
+HostName                       linux-2622.lab.cae.wisc.edu
+ProcessIdentifier              857850
+ProcessCreationTime_UTC        1797360198
+ProcessCreationTime_Readable   Tue Dec 15 12:43:18 2026 CST
+AppIdentifier                  /srv/auto/apps/cadence/IC251/tools.lnx86/dfII/bin/64bit/virtuoso
+OSType                         lnx86
+ReasonForPlacingEditLock       
+FilePathUsedToEditLock         /userspace/hnhughes/ece555team/ece555_team_lib/NAND/physConfig/physExpand.cfg
+TimeEditLocked                 Tue Dec 15 15:22:15 2026 CST

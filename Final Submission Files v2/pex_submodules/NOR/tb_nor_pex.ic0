@@ -1,0 +1,84 @@
+* "simulator" "PrimeSim HSPICE"
+* "version" "Y-2026.03 linux64"
+* "format" "HSP"
+* "rundate" "19:14:49 12/15/2026 "
+* "netlist" "tb_nor_pex.sp "
+* "runtitle" "* tb_nor_pex.sp -- post-layout testbench for the nor cell (hspice)"
+* time =  0.000e+00       
+* temperature =  2.500e+01       
+*** BEGIN: Saved Operating Point ***                     
+.option 
++ gmindc= 1.000e-12       
+.nodeset
++ a = 0.000e+00       
++ b = 0.000e+00       
++ nld_1 = 2.296e-07       
++ nld_2 = 2.296e-07       
++ nld_3 = 2.296e-07       
++ nld_4 = 2.296e-07       
++ vdd = 9.000e-01       
++ vddl = 9.000e-01       
++ vss = 0.000e+00       
++ y = 9.000e-01       
++ xdut.n_a_1 = 3.056e-11       
++ xdut.n_a_3 = 4.568e-11       
++ xdut.n_a_4 = 5.729e-12       
++ xdut.n_a_7 = 1.714e-11       
++ xdut.n_b_1 = 1.883e-11       
++ xdut.n_b_3 = 2.958e-11       
++ xdut.n_b_5 = 7.395e-13       
++ xdut.n_b_7 = 5.346e-12       
++ xdut.n_mm0_d = 9.000e-01       
++ xdut.n_mm0_g = 2.958e-11       
++ xdut.n_mm1_d = 9.000e-01       
++ xdut.n_mm1_g = 4.568e-11       
++ xdut.n_mm2_d = 9.000e-01       
++ xdut.n_mm2_g = 4.168e-11       
++ xdut.n_mm2_s = 9.000e-01       
++ xdut.n_mm3_d = 9.000e-01       
++ xdut.n_mm3_g = 3.359e-11       
++ xdut.n_net11_1 = 9.000e-01       
++ xdut.n_y_11 = 9.000e-01       
++ xdut.n_y_12 = 9.000e-01       
++ xdut.n_y_2 = 9.000e-01       
++ xdut.n_y_7 = 9.000e-01       
++ xdut.n_y_8 = 9.000e-01       
++ xdut.x_pm_nor%b.4 = 0.000e+00       
++ xdut.x_pm_nor%b.6 = 0.000e+00       
++ xdut.x_pm_nor%b.9 = 2.690e-11       
++ xdut.x_pm_nor%b.10 = 2.441e-11       
++ xdut.x_pm_nor%b.11 = 2.578e-11       
++ xdut.x_pm_nor%b.12 = 2.801e-11       
++ xdut.x_pm_nor%b.13 = 3.003e-11       
++ xdut.x_pm_nor%b.16 = 8.465e-12       
++ xdut.x_pm_nor%b.18 = 2.165e-12       
++ xdut.x_pm_nor%b.21 = 2.807e-13       
++ xdut.x_pm_nor%b.22 = 0.000e+00       
++ xdut.x_pm_nor%y.1 = 9.000e-01       
++ xdut.x_pm_nor%y.9 = 9.000e-01       
++ xdut.x_pm_nor%y.10 = 9.000e-01       
++ xdut.x_pm_nor%y.14 = 9.000e-01       
++ xdut.x_pm_nor%y.17 = 9.000e-01       
++ xdut.x_pm_nor%y.18 = 9.000e-01       
++ xdut.x_pm_nor%y.19 = 9.000e-01       
++ xdut.x_pm_nor%y.20 = 9.000e-01       
++ xdut.x_pm_nor%y.21 = 9.000e-01       
++ xdut.x_pm_nor%y.22 = 9.000e-01       
++ xdut.x_pm_nor%y.23 = 9.000e-01       
++ xdut.x_pm_nor%y.25 = 9.000e-01       
++ xdut.x_pm_nor%y.26 = 9.000e-01       
++ xdut.x_pm_nor%y.28 = 9.000e-01       
++ xdut.x_pm_nor%y.29 = 9.000e-01       
++ xdut.x_pm_nor%a.5 = 0.000e+00       
++ xdut.x_pm_nor%a.6 = 2.776e-12       
++ xdut.x_pm_nor%a.9 = 4.140e-11       
++ xdut.x_pm_nor%a.10 = 3.788e-11       
++ xdut.x_pm_nor%a.11 = 3.614e-11       
++ xdut.x_pm_nor%a.12 = 3.750e-11       
++ xdut.x_pm_nor%a.13 = 3.812e-11       
++ xdut.x_pm_nor%a.16 = 2.019e-11       
++ xdut.x_pm_nor%a.18 = 1.177e-11       
++ xdut.x_pm_nor%a.19 = 7.155e-12       
++ xdut.x_pm_nor%a.22 = 0.000e+00       
++ xdut.x_pm_nor%a.23 = 0.000e+00       
+***   END: Saved Operating Point ***                     

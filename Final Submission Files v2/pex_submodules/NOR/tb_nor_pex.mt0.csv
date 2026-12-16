@@ -1,0 +1,5 @@
+$DATA1 SOURCE='PrimeSim HSPICE' VERSION='Y-2026.03 linux64' PARAM_COUNT=0
+$OPTION MEASFORM=3
+.TITLE '* tb_nor_pex.sp -- post-layout testbench for the nor cell (hspice)'
+s000,c000,s001,c001,s002,c002,s003,c003,s004,c004,s005,c005,s006,c006,s007,c007,s008,c008,nfail_func,ncombo,tpd_f_001,mx_f_001,tpd_r_002,mx_r_002,tpd_f_003,mx_f_003,tpd_r_008,mx_r_008,tpd_rise,tpd_fall,tpd_max,fmax_ghz,ivdd_avg,pwr_avg,e_per_step,temper,alter#
+ 9.000e-01,   0.0, 4.597e-07,   0.0, 9.000e-01,   0.0, 1.569e-05,   0.0, 2.069e-08,   0.0, 5.199e-07,   0.0, 5.772e-06,   0.0, 1.613e-05,   0.0, 9.000e-01,   0.0,   0.0, 4.000e+00, 1.641e-11, 1.641e-11, 1.306e-11, 1.306e-11, 1.778e-11, 1.778e-11, 1.231e-11, 1.306e-11, 1.306e-11, 1.778e-11, 1.778e-11, 5.625e+01,-3.638e-07, 3.274e-07, 3.274e-16, 2.500e+01,1

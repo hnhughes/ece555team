@@ -1,0 +1,5 @@
+$DATA1 SOURCE='PrimeSim HSPICE' VERSION='Y-2026.03 linux64' PARAM_COUNT=0
+$OPTION MEASFORM=3
+.TITLE '* tb_inv_pex.sp -- post-layout testbench for the inv cell (hspice)'
+s0,s1,s2,s3,s4,nfail_func,tpd_f1,tpd_r1,tpd_f2,tpd_r2,tpd_fall,tpd_rise,tpd_max,fmax_ghz,tf1,tr1,tf2,tr2,ivdd_avg,pwr_avg,e_per_step,temper,alter#
+ 9.000e-01, 1.637e-07, 9.000e-01, 1.637e-07, 9.000e-01,   0.0, 7.704e-12, 9.456e-12, 7.704e-12, 9.456e-12, 7.704e-12, 9.456e-12, 9.456e-12, 1.058e+02, 9.389e-12, 1.023e-11, 9.389e-12, 1.023e-11,-7.285e-07, 6.556e-07, 6.556e-16, 2.500e+01,1

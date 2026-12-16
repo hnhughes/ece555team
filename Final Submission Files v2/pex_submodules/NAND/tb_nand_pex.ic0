@@ -1,0 +1,75 @@
+* "simulator" "PrimeSim HSPICE"
+* "version" "Y-2026.03 linux64"
+* "format" "HSP"
+* "rundate" "15:43:22 12/15/2026 "
+* "netlist" "tb_nand_pex.sp "
+* "runtitle" "* tb_nand_pex.sp -- exhaustive post-layout test of the nand2 cell (hspice)"
+* time =  0.000e+00       
+* temperature =  2.500e+01       
+*** BEGIN: Saved Operating Point ***                     
+.option 
++ gmindc= 1.000e-12       
+.nodeset
++ a = 0.000e+00       
++ b = 0.000e+00       
++ nld_y_1 = 2.296e-07       
++ nld_y_2 = 2.296e-07       
++ nld_y_3 = 2.296e-07       
++ nld_y_4 = 2.296e-07       
++ vdd = 9.000e-01       
++ vddl = 9.000e-01       
++ vss = 0.000e+00       
++ y = 9.000e-01       
++ xdut.n_a_1 = 3.240e-11       
++ xdut.n_a_3 = 6.110e-11       
++ xdut.n_a_4 = 1.070e-11       
++ xdut.n_b_1 = 7.053e-12       
++ xdut.n_b_3 = 8.374e-12       
++ xdut.n_b_4 = 2.330e-12       
++ xdut.n_mm0_d = 9.000e-01       
++ xdut.n_mm0_g = 6.110e-11       
++ xdut.n_mm0_s = 3.167e-02       
++ xdut.n_mm1_d = 3.167e-02       
++ xdut.n_mm1_g = 8.374e-12       
++ xdut.n_mm2_d = 9.000e-01       
++ xdut.n_mm2_g = 4.643e-11       
++ xdut.n_mm3_d = 9.000e-01       
++ xdut.n_mm3_g = 1.399e-11       
++ xdut.n_net1_1 = 3.167e-02       
++ xdut.n_net1_3 = 3.167e-02       
++ xdut.n_y_1 = 9.000e-01       
++ xdut.n_y_12 = 9.000e-01       
++ xdut.n_y_7 = 9.000e-01       
++ xdut.n_y_8 = 9.000e-01       
++ xdut.x_pm_nand%a.6 = 4.828e-11       
++ xdut.x_pm_nand%a.7 = 4.604e-11       
++ xdut.x_pm_nand%a.8 = 4.080e-11       
++ xdut.x_pm_nand%a.9 = 4.225e-11       
++ xdut.x_pm_nand%a.10 = 4.287e-11       
++ xdut.x_pm_nand%a.13 = 3.480e-11       
++ xdut.x_pm_nand%a.17 = 1.070e-11       
++ xdut.x_pm_nand%a.18 = 4.243e-12       
++ xdut.x_pm_nand%b.6 = 8.364e-12       
++ xdut.x_pm_nand%b.7 = 8.362e-12       
++ xdut.x_pm_nand%b.8 = 8.358e-12       
++ xdut.x_pm_nand%b.9 = 9.813e-12       
++ xdut.x_pm_nand%b.10 = 1.043e-11       
++ xdut.x_pm_nand%b.13 = 7.053e-12       
++ xdut.x_pm_nand%b.17 = 2.330e-12       
++ xdut.x_pm_nand%b.18 = 9.235e-13       
++ xdut.x_pm_nand%y.2 = 9.000e-01       
++ xdut.x_pm_nand%y.9 = 9.000e-01       
++ xdut.x_pm_nand%y.10 = 9.000e-01       
++ xdut.x_pm_nand%y.11 = 9.000e-01       
++ xdut.x_pm_nand%y.13 = 9.000e-01       
++ xdut.x_pm_nand%y.15 = 9.000e-01       
++ xdut.x_pm_nand%y.16 = 9.000e-01       
++ xdut.x_pm_nand%y.17 = 9.000e-01       
++ xdut.x_pm_nand%y.18 = 9.000e-01       
++ xdut.x_pm_nand%y.20 = 9.000e-01       
++ xdut.x_pm_nand%y.21 = 9.000e-01       
++ xdut.x_pm_nand%y.22 = 9.000e-01       
++ xdut.x_pm_nand%y.23 = 9.000e-01       
++ xdut.x_pm_nand%y.26 = 9.000e-01       
++ xdut.x_pm_nand%net1.5 = 3.167e-02       
+***   END: Saved Operating Point ***                     

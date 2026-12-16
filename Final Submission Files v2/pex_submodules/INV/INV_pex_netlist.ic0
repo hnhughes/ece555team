@@ -1,0 +1,57 @@
+* "simulator" "PrimeSim HSPICE"
+* "version" "Y-2026.03 linux64"
+* "format" "HSP"
+* "rundate" "18:38:45 12/15/2026 "
+* "netlist" "tb_inv_pex.sp "
+* "runtitle" "* tb_inv_pex.sp -- post-layout testbench for the inv cell (hspice)"
+* time =  0.000e+00       
+* temperature =  2.500e+01       
+*** BEGIN: Saved Operating Point ***                     
+.option 
++ gmindc= 1.000e-12       
+.nodeset
++ in = 0.000e+00       
++ nld_1 = 2.296e-07       
++ nld_2 = 2.296e-07       
++ nld_3 = 2.296e-07       
++ nld_4 = 2.296e-07       
++ out = 9.000e-01       
++ vdd = 9.000e-01       
++ vddl = 9.000e-01       
++ vss = 0.000e+00       
++ xdut.n_in_3 = 7.058e-11       
++ xdut.n_in_9 = 1.095e-11       
++ xdut.n_mm0_d = 9.000e-01       
++ xdut.n_mm0_g = 7.058e-11       
++ xdut.n_mm1_d = 9.000e-01       
++ xdut.n_mm1_g = 5.593e-11       
++ xdut.n_out_11 = 9.000e-01       
++ xdut.n_out_7 = 9.000e-01       
++ xdut.n_out_8 = 9.000e-01       
++ xdut.x_pm_inv%in.1 = 3.864e-11       
++ xdut.x_pm_inv%in.4 = 0.000e+00       
++ xdut.x_pm_inv%in.5 = 0.000e+00       
++ xdut.x_pm_inv%in.6 = 7.644e-13       
++ xdut.x_pm_inv%in.7 = 0.000e+00       
++ xdut.x_pm_inv%in.8 = 7.644e-13       
++ xdut.x_pm_inv%in.11 = 5.776e-11       
++ xdut.x_pm_inv%in.12 = 5.538e-11       
++ xdut.x_pm_inv%in.13 = 5.030e-11       
++ xdut.x_pm_inv%in.14 = 5.171e-11       
++ xdut.x_pm_inv%in.15 = 5.237e-11       
++ xdut.x_pm_inv%in.18 = 1.695e-11       
++ xdut.x_pm_inv%in.19 = 4.427e-12       
++ xdut.x_pm_inv%in.21 = 7.644e-13       
++ xdut.x_pm_inv%out.1 = 9.000e-01       
++ xdut.x_pm_inv%out.2 = 9.000e-01       
++ xdut.x_pm_inv%out.9 = 9.000e-01       
++ xdut.x_pm_inv%out.10 = 9.000e-01       
++ xdut.x_pm_inv%out.14 = 9.000e-01       
++ xdut.x_pm_inv%out.15 = 9.000e-01       
++ xdut.x_pm_inv%out.16 = 9.000e-01       
++ xdut.x_pm_inv%out.17 = 9.000e-01       
++ xdut.x_pm_inv%out.19 = 9.000e-01       
++ xdut.x_pm_inv%out.20 = 9.000e-01       
++ xdut.x_pm_inv%out.21 = 9.000e-01       
++ xdut.x_pm_inv%out.22 = 9.000e-01       
+***   END: Saved Operating Point ***                     
